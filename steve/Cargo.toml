@@ -1,0 +1,15 @@
+[package]
+name = "tinyasr-stream"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Steve's ears on tinyasr: hears the microphone and prints each phrase in whisper-stream's lines"
+
+[dependencies]
+tinyasr = { path = ".." }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
